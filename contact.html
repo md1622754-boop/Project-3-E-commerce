@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="imge/png" href="taitle1.jpeg">
+    <title>E-commeres.ShopNex</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+
+    <style>
+        /* fooder section */
+
+
+        .footer-section {
+            background: #111;
+            color: #fff;
+            padding: 30px 0;
+        }
+
+        .footer-section h4 {
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .footer-section h5 {
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #bbb;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #fff;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: #1e293b;
+            color: #fff;
+            border-radius: 50%;
+            margin-right: 10px;
+            font-size: 20px;
+            transition: 0.4s;
+            text-decoration: none;
+        }
+
+        /* hover animation */
+        .social-icons a:hover {
+            transform: rotate(10deg) scale(1.1);
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Facebook */
+        .social-icons .bi-facebook:hover {
+            color: #ffffff;
+            box-shadow: #1877f2;
+
+        }
+
+        /* YouTube */
+        .social-icons .bi-youtube:hover {
+            color: #ff0000;
+            box-shadow: #ff0000;
+        }
+
+        /* Instagram */
+        .social-icons .bi-instagram:hover {
+            color: #e1306c;
+            box-shadow: #e1306c;
+        }
+
+        /* WhatsApp */
+        .social-icons .bi-whatsapp:hover {
+            color: #25d366;
+            box-shadow: #25d366;
+        }
+
+        .copyright {
+            border-top: 1px solid #333;
+            margin-top: 30px;
+            padding-top: 15px;
+            text-align: center;
+            color: #aaa;
+        }
+    </style>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="E-commers.html">Shop<span class="text-danger">Nex</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="E-commers.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="all products.html">Shop</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Categories</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#">Fashion</a></li>
+                            <li><a class="dropdown-item" href="#">Mobiles</a></li>
+                            <li><a class="dropdown-item" href="#">Laptops</a></li>
+                            <li><a class="dropdown-item" href="#">Home Appliances</a></li>
+                            <li><a class="dropdown-item" href="#">Beauty</a></li>
+                            <li><a class="dropdown-item" href="#">Accessories</a></li>
+                            <li><a class="dropdown-item" href="#">Gaming</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link " href="#">Best Sellers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="deals.html">Deals</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Contact</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-danger px-4" href="Login.html">Log in</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+    <!-- navbar End  -->
+
+
+
+
+    <style>
+        #contact {
+            background: linear-gradient(180deg, #ffffff, #f8f9fa);
+        }
+
+        /* Contact Cards */
+        .contact-card {
+            background: #fff;
+            border-radius: 18px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #dc3545, #ff6b6b);
+            color: #fff;
+            font-size: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+        }
+
+        /* Form */
+        .contact-form {
+            background: #fff;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            border-radius: 10px;
+        }
+
+        .btn-contact {
+            background: #dc3545;
+            color: #fff;
+            border-radius: 50px;
+            padding: 10px 30px;
+        }
+
+        .btn-contact:hover {
+            background: #b02a37;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: #fff;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            text-decoration: none;
+        }
+
+        .whatsapp-btn:hover {
+            background: #1ebe5d;
+            color: #fff;
+        }
+
+        .section-title span {
+            color: #dc3545;
+        }
+
+        iframe {
+            border-radius: 20px;
+            width: 100%;
+            height: 100%;
+        }
+
+
+
+
+
+
+
+
+        /* RESPONSIVE  */
+
+        /* Tablet */
+        @media (max-width: 991px) {
+
+            .contact-card {
+                padding: 20px;
+            }
+
+            .contact-form {
+                padding: 25px;
+            }
+
+        }
+
+        /* Mobile */
+        @media (max-width: 767px) {
+
+            /* Section spacing */
+            #contact {
+                padding: 40px 0;
+            }
+
+            /* Title */
+            .section-title {
+                font-size: 24px;
+            }
+
+            /* Contact cards spacing */
+            .contact-card {
+                padding: 18px;
+            }
+
+            .contact-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 22px;
+            }
+
+            /* Form */
+            .contact-form {
+                padding: 20px;
+            }
+
+            .contact-form input,
+            .contact-form textarea {
+                font-size: 14px;
+            }
+
+            /* Map height fix */
+            iframe {
+                min-height: 250px;
+            }
+
+            /* WhatsApp button */
+            .whatsapp-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 22px;
+                bottom: 15px;
+                right: 15px;
+            }
+
+        }
+
+        /* Small Mobile */
+        @media (max-width: 480px) {
+
+            .section-title {
+                font-size: 20px;
+            }
+
+            .contact-text {
+                font-size: 13px;
+            }
+
+        }
+    </style>
+
+    <section id="contact" class="py-5">
+        <div class="container">
+
+            <!-- Title -->
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Contact <span>ShopNex</span></h2>
+                <p class="text-muted">Feel free to contact us anytime</p>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="row g-4 mb-5">
+
+                <div class="col-md-4">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="bi bi-geo-alt"></i></div>
+                        <h5>Location</h5>
+                        <p class="text-muted"> Sylhet Polytechnic Institute Bangladesh</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="bi bi-envelope"></i></div>
+                        <h5>Email</h5>
+                        <p class="text-muted">support@shopnex.com</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="bi bi-telephone"></i></div>
+                        <h5>Phone</h5>
+                        <p class="text-muted">+8801614858539</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Form + Map -->
+            <div class="row g-4">
+
+                <!-- Form -->
+                <div class="col-lg-6">
+                    <div class="contact-form">
+                        <form id="contactForm">
+
+                            <input type="text" id="name" class="form-control mb-3" placeholder="Your Name">
+                            <input type="email" id="email" class="form-control mb-3" placeholder="Your Email">
+                            <input type="text" id="subject" class="form-control mb-3" placeholder="Subject">
+                            <textarea id="message" class="form-control mb-3" rows="5" placeholder="Message"></textarea>
+
+                            <button type="submit" class="btn btn-contact w-100">Send Message</button>
+
+                            <p id="formMsg" class="text-center mt-3"></p>
+
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Google Map -->
+                <div class="col-lg-6">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.403801273615!2d91.8554780739359!3d24.884204344309737!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3751aacf1e88faff%3A0x236b26b78903a732!2sSylhet%20Polytechnic%20Institute!5e0!3m2!1sen!2sbd!4v1776197245006!5m2!1sen!2sbd"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        style="width: 100%; height: 100%; border-radius: 50px;">
+
+
+                    </iframe>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/01614858539" class="whatsapp-btn" target="_blank">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <script>
+        // Simple Form Validation
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let message = document.getElementById("message").value.trim();
+            let msg = document.getElementById("formMsg");
+
+            if (name === "" || email === "" || message === "") {
+                msg.style.color = "red";
+                msg.innerText = "Please fill all required fields!";
+            } else {
+                msg.style.color = "green";
+                msg.innerText = "Message sent successfully!";
+            }
+        });
+    </script>
+
+
+
+
+
+    <!-- Footer Start -->
+
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-3">
+                    <h4 class="fw-bold">Shop<span class="text-danger">Nex</span></h4>
+                    <p>Your one-stop destination for premium shopping experience with top deals and trusted brands.Best
+                        price with trusted service.</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Offers</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h5>Categories</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Smartphones</a></li>
+                        <li><a href="#">Laptops</a></li>
+                        <li><a href="#">Smart Watch</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h5>Contact</h5>
+                    <p>Email: support@shopnex.com</p>
+                    <p>Phone: +8801614858539</p>
+
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/md.moshiur.121398"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.youtube.com/@mdmijan7288"><i class="bi bi-youtube"></i></a>
+                        <a href="https://www.instagram.com/md.moshiur.121398?igsh=MXB5N2NhdHBvcm1vaw=="><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="https://wa.me/qr/LVBXWQQXUIIOM1" target="_blank"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                © 2026 AutoNex. All Rights Reserved.
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Footer End -->
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

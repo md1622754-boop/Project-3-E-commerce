@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="imge/png" href="taitle1.jpeg">
+    <title>E-commeres.ShopNex</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+      <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+
+  <style>
+    /* fooder section */
+
+  
+.footer-section{
+background:#111;
+color:#fff;
+padding:30px 0;
+}
+
+.footer-section h4{
+font-weight:600;
+margin-bottom:15px;
+}
+
+.footer-section h5{
+margin-bottom:20px;
+}
+
+.footer-links{
+list-style:none;
+padding:0;
+}
+
+.footer-links li{
+margin-bottom:10px;
+}
+
+.footer-links a{
+color:#bbb;
+text-decoration:none;
+transition:0.3s;
+}
+
+.footer-links a:hover{
+color:#fff;
+}
+
+.social-icons a{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:45px;
+height:45px;
+background:#1e293b;
+color:#fff;
+border-radius:50%;
+margin-right:10px;
+font-size:20px;
+transition:0.4s;
+text-decoration:none;
+}
+
+/* hover animation */
+.social-icons a:hover{
+transform:rotate(10deg) scale(1.1);
+box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+/* Facebook */
+.social-icons .bi-facebook:hover{
+color:#ffffff;
+box-shadow:#1877f2 ;
+
+}
+
+/* YouTube */
+.social-icons .bi-youtube:hover{
+color:#ff0000;
+box-shadow: #ff0000;
+}
+
+/* Instagram */
+.social-icons .bi-instagram:hover{
+color:#e1306c;
+box-shadow: #e1306c;
+}
+
+/* WhatsApp */
+.social-icons .bi-whatsapp:hover{
+color:#25d366;
+box-shadow: #25d366;
+}
+
+.copyright{
+border-top:1px solid #333;
+margin-top:30px;
+padding-top:15px;
+text-align:center;
+color:#aaa;
+}
+  </style>
+
+    
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">Shop<span class="text-danger">Nex</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="E-commers.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="all products.html">Shop</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Categories</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Electronics</a></li>
+              <li><a class="dropdown-item" href="#">Fashion</a></li>
+              <li><a class="dropdown-item" href="#">Mobiles</a></li>
+              <li><a class="dropdown-item" href="#">Laptops</a></li>
+              <li><a class="dropdown-item" href="#">Home Appliances</a></li>
+              <li><a class="dropdown-item" href="#">Beauty</a></li>
+              <li><a class="dropdown-item" href="#">Accessories</a></li>
+              <li><a class="dropdown-item" href="#">Gaming</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#">Best Sellers</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">Deals</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a class="btn btn-danger px-4" href="Login.html">Log in</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+    
+
+<!-- navbar End  -->
+
+
+
+<style>
+/* ShopNex Deals Section */
+
+#deals {
+  background: linear-gradient(180deg, #f8f9fa, #ffffff);
+}
+
+.deal-banner {
+  background: linear-gradient(135deg, #111, #2d2d2d);
+  color: #fff;
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.deal-banner h2 span {
+  color: #dc3545;
+}
+
+.countdown {
+  display: flex;
+  gap: 15px;
+}
+
+.count-box {
+  background: #fff;
+  color: #000;
+  padding: 10px 15px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 60px;
+}
+
+.count-box h4 {
+  margin: 0;
+  font-weight: 700;
+}
+
+/* Product Card */
+.deal-card {
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.deal-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.deal-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.badge-sale {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+/* Responsive */
+@media(max-width:767px){
+  .deal-banner{
+    padding:25px;
+    text-align:center;
+  }
+
+  .countdown{
+    justify-content:center;
+  }
+
+  .deal-card img{
+    height:150px;
+  }
+}
+</style>
+
+<section id="deals" class="py-5">
+<div class="m-3">
+
+<!-- Header -->
+<div class="text-center mb-5">
+  <h2 class="fw-bold">🔥 Hot <span style="color:#dc3545;">Deals</span></h2>
+  <p class="text-muted">Grab the best offers before time runs out!</p>
+</div>
+
+<!-- Banner -->
+<div class="deal-banner mb-5">
+  <div class="row align-items-center">
+
+    <div class="col-lg-6">
+      <h2 class="fw-bold">Big Sale Up To <span>50% OFF</span></h2>
+      <p>Electronics, Fashion & More</p>
+      <button class="btn btn-danger mt-3">Shop Now</button>
+    </div>
+
+    <div class="col-lg-6 text-lg-end mt-4 mt-lg-0">
+      <div class="countdown" id="countdown">
+        <div class="count-box"><h4 id="days">00</h4><small>Days</small></div>
+        <div class="count-box"><h4 id="hours">00</h4><small>Hours</small></div>
+        <div class="count-box"><h4 id="minutes">00</h4><small>Min</small></div>
+        <div class="count-box"><h4 id="seconds">00</h4><small>Sec</small></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Products -->
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-3">
+  <div class="card deal-card position-relative">
+    <span class="badge bg-danger badge-sale">-30%</span>
+    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" class="card-img-top">
+    <div class="card-body">
+      <h6 class="fw-bold">Smartphone</h6>
+      <p class="text-danger">$499 <del class="text-muted">$699</del></p>
+      <button class="btn btn-dark w-100">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+  <div class="card deal-card position-relative">
+    <span class="badge bg-danger badge-sale">-20%</span>
+    <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef" class="card-img-top">
+    <div class="card-body">
+      <h6 class="fw-bold">Laptop</h6>
+      <p class="text-danger">$899 <del class="text-muted">$1100</del></p>
+      <button class="btn btn-dark w-100">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+  <div class="card deal-card position-relative">
+    <span class="badge bg-danger badge-sale">-40%</span>
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" class="card-img-top">
+    <div class="card-body">
+      <h6 class="fw-bold">Jacket</h6>
+      <p class="text-danger">$59 <del class="text-muted">$99</del></p>
+      <button class="btn btn-dark w-100">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+  <div class="card deal-card position-relative">
+    <span class="badge bg-danger badge-sale">-25%</span>
+    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e" class="card-img-top">
+    <div class="card-body">
+      <h6 class="fw-bold">Headphones</h6>
+      <p class="text-danger">$149 <del class="text-muted">$199</del></p>
+      <button class="btn btn-dark w-100">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<script>
+// Countdown Timer
+let countDate = new Date().getTime() + (2 * 24 * 60 * 60 * 1000); // 2 days
+
+setInterval(() => {
+  let now = new Date().getTime();
+  let gap = countDate - now;
+
+  let d = Math.floor(gap / (1000 * 60 * 60 * 24));
+  let h = Math.floor((gap % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  let m = Math.floor((gap % (1000 * 60 * 60)) / (1000 * 60));
+  let s = Math.floor((gap % (1000 * 60)) / 1000);
+
+  document.getElementById("days").innerText = d;
+  document.getElementById("hours").innerText = h;
+  document.getElementById("minutes").innerText = m;
+  document.getElementById("seconds").innerText = s;
+}, 1000);
+</script>
+
+
+
+
+
+<!-- Footer Start -->
+
+<footer class="footer-section">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-3">
+<h4 class="fw-bold">Shop<span class="text-danger">Nex</span></h4>
+<p>Your one-stop destination for premium shopping experience with top deals and trusted brands.Best price with trusted service.</p>
+</div>
+
+<div class="col-md-3">
+<h5>Quick Links</h5>
+<ul class="footer-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">All Products</a></li>
+<li><a href="#">Best Sellers</a></li>
+<li><a href="#">Offers</a></li>
+</ul>
+</div>
+
+<div class="col-md-3">
+<h5>Categories</h5>
+<ul class="footer-links">
+<li><a href="#">Smartphones</a></li>
+<li><a href="#">Laptops</a></li>
+<li><a href="#">Smart Watch</a></li>
+<li><a href="#">Accessories</a></li>
+</ul>
+</div>
+
+<div class="col-md-3">
+<h5>Contact</h5>
+<p>Email: support@shopnex.com</p>
+<p>Phone: +8801614858539</p>
+
+<div class="social-icons">
+<a href="https://www.facebook.com/md.moshiur.121398"><i class="bi bi-facebook"></i></a>
+<a href="https://www.youtube.com/@mdmijan7288"><i class="bi bi-youtube"></i></a>
+<a href="https://www.instagram.com/md.moshiur.121398?igsh=MXB5N2NhdHBvcm1vaw=="><i class="bi bi-instagram"></i></a>
+<a href="https://wa.me/qr/LVBXWQQXUIIOM1" target="_blank"><i class="bi bi-whatsapp"></i></a> 
+</div>
+
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 AutoNex. All Rights Reserved.
+</div>
+
+</div>
+
+</footer>
+
+<!-- Footer End -->
+
+  
+
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

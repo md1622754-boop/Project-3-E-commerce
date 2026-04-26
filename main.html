@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="imge/png" href="logo.png">
+    <title>E-commeres.ShopNex</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+     <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+<body class="p-0" >
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="E-commers.html">Shop<span class="text-danger">Nex</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="all products.html">Shop</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Categories</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Electronics</a></li>
+              <li><a class="dropdown-item" href="#">Fashion</a></li>
+              <li><a class="dropdown-item" href="#">Mobiles</a></li>
+              <li><a class="dropdown-item" href="#">Laptops</a></li>
+              <li><a class="dropdown-item" href="#">Home Appliances</a></li>
+              <li><a class="dropdown-item" href="#">Beauty</a></li>
+              <li><a class="dropdown-item" href="#">Accessories</a></li>
+              <li><a class="dropdown-item" href="#">Gaming</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="best sell.html">Best Sellers</a></li>
+          <li class="nav-item"><a class="nav-link" href="deals.html">Deals</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a class="btn btn-danger px-4" href="Login.html">Log in</a>
+          </li>
+        </ul>
+      </div> 
+    </div>
+  </nav>
+
+  
+    
+
+<!-- navbar End  -->
+
+<div id="carSection">
+
+<div id="buttonSection">
+<section class="featured-section">
+  <div class="container-fluid featured-wrap" style="margin-top: auto, 10px;">
+    <h1 class="featured">Featured <span style="color: red;">Categorise</span></h1>
+
+    <!-- Button Section -->
+    <div class="category-grid">
+
+      <button class="btn category-btn m-1" onclick="showOutput('p1')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FiPhone-17-Pro-Max-cosmic-orange-8534.jpg&w=1200&q=75" class="card-img-top" alt="..." >
+          <p class="titles">Mobile Phone</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p2')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FiPad-10.9-10th-Gen---2022-Blue-2942.jpg&w=1200&q=75" class="card-img-top" alt="...">
+          <p class="titles">Tablet</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p3')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FSamsung-Galaxy-Book3-360-1603.jpg&w=750&q=75" class="card-img-top" alt="..." >
+          <p class="titles">Laptop</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p4')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FAirpods-min-3678.jpg&w=1200&q=75" class="card-img-top" alt="..." style="width: 50%;">
+          <p class="titles">AirPods</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p5')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FOverhead-Headphone-min-7865.jpg&w=1200&q=75" class="card-img-top" alt="..." >
+          <p class="titles">Headphone</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p6')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FJBL-GO-4-Portable-Waterproof-Speaker-Blue-3987.jpg&w=750&q=75" class="card-img-top" alt="..." >
+          <p class="titles">Speakers</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p7')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2F2023-77456.jpg&w=750&q=75" class="card-img-top" alt="..." >
+          <p class="titles">Adapter</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p8')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FOnePlus-SUPERVOOC-Type-C-to-Type-C-Cable-100cm-(1)-6272.jpg&w=750&q=75" class="card-img-top" alt="..." >
+          <p class="titles">Cables</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p9')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FBaseus-Comet-Series-Dual-Cable-Digital-Display-Fast-Charge-Power-Bank-20000mAh-22.5W-9394.jpg&w=750&q=75" class="card-img-top" alt="..." >
+          <p class="titles">Power Bank</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p10')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FHubs-%26-Docs-min-8125.jpg&w=750&q=75" alt="..." >
+          <p class="titles">Habs & Docks</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p11')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FMaxco-MW11-Geometry-Series-3-in-1-Magsafe-Wireless-Charger-3-6253.jpg&w=750&q=75" class="card-img-top" alt="..." >
+          <p class="titles">Wireless Charger</p>
+        </div>
+      </button>
+
+      <button class="btn category-btn m-1" onclick="showOutput('p12')">
+        <div class="col">
+          <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fthumb%2FGazi-Power-Smiss-Mixer-Grinder---1200W-9284.png&w=640&q=75" class="card-img-top" alt="..." >
+          <p class="titles">Home Application</p>
+        </div>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+
+ <!-- Flash Sale -->
+  <section class="py-2 m-2">
+    
+      <div class="flash-sale shadow">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h2 class="fw-bold mb-3">⚡ Flash Sale - Up to 50% Off</h2>
+            <p class="mb-4">Grab limited-time deals on electronics, fashion, accessories, and more before the offer ends.</p>
+            <a href="#" class="btn btn-danger btn-lg">Shop Flash Sale</a>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+            <h1 class="display-5 fw-bold text-danger">50% OFF</h1>
+          </div>
+        </div>
+      </div>
+    
+  </section>
+
+
+</section>
+
+<!-- 2nd section -->
+ 
+
+
+
+
+
+ <section class="m-2">
+      
+<!-- Car Section -->
+
+ <div class="contant" >
+        <h1 class="h1">Featured <span style="color: red;">Cars</span></h1>
+
+            <div class="tab-group">
+ 
+<div class="">
+
+<!-- Slider 1 -->
+<div class="slider-section">
+    <div class="slider-btns">
+        <button class="arrow left-btn">❮</button>
+        <button class="arrow right-btn">❯</button>
+    </div>
+
+    <div class="car-slider">
+
+        <!-- Car 1 -->
+        <div class="car-card">  
+           <div class="card" style="width: 185px;">
+  <img src="https://www.applegadgetsbd.com/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2FAirPods-Pro-3-7217.png&w=750&q=100" class="card-img-top p-1" alt="Toyota Corolla">
+
+  <div class="card-body">
+    <h5 class="card-title">Toyota Corolla</h5>
+    <p>$25,000</p>
+
+    <!-- buttons -->
+    <div class="d-flex gap-1">
+
+      <button class="btn btn-primary btn-sm w-50" onclick="showDetails('details1')">Buy Now </button>
+      
+      <a href="#" class="btn btn-dark btn-sm w-50" style="font-size: 18px;"> <i class="bi bi-cart4"></i> </a>
+    </div>
+  </div>
+</div>  
+
+        </div>
+
+        <!-- Car 2 -->
+        <div class="car-card">  
+           <div class="card" style="width: 185px;">
+  <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="card-img-top" alt="Toyota Corolla">
+
+  <div class="card-body">
+    <h5 class="card-title">Toyota Corolla</h5>
+    <p>$25,000</p>
+
+    <!-- buttons -->
+    <div class="d-flex gap-1">
+
+      <button class="btn btn-primary btn-sm w-50" onclick="showDetails('details1')">Buy Now </button>
+      
+      <a href="#" class="btn btn-dark btn-sm w-50" style="font-size: 18px;"> <i class="bi bi-cart4"></i> </a>
+    </div>
+  </div>
+</div>  
+
+        </div>
+
+        <!-- Car 3 -->
+        <div class="car-card">  
+           <div class="card" style="width: 185px;">
+  <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="card-img-top" alt="Toyota Corolla">
+
+  <div class="card-body">
+    <h5 class="card-title">Toyota Corolla</h5>
+    <p>$25,000</p>
+
+    <!-- buttons -->
+    <div class="d-flex gap-1">
+
+      <button class="btn btn-primary btn-sm w-50" onclick="showDetails('details1')">Buy Now </button>
+      
+      <a href="#" class="btn btn-dark btn-sm w-50" style="font-size: 18px;"> <i class="bi bi-cart4"></i> </a>
+    </div>
+  </div>
+</div>  
+
+        </div>
+        <!-- Car 4 -->
+       <div class="car-card">  
+           <div class="card" style="width: 185px;">
+  <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="card-img-top" alt="Toyota Corolla">
+
+  <div class="card-body">
+    <h5 class="card-title">Toyota Corolla</h5>
+    <p>$25,000</p>
+
+    <!-- buttons -->
+    <div class="d-flex gap-1">
+
+      <button class="btn btn-primary btn-sm w-50" onclick="showDetails('details1')">Buy Now </button>
+      
+      <a href="#" class="btn btn-dark btn-sm w-50" style="font-size: 18px;"> <i class="bi bi-cart4"></i> </a>
+    </div>
+  </div>
+</div>  
+
+        </div>
+
+        <!-- Car 5 -->
+        <div class="car-card">  
+           <div class="card" style="width: 185px;">
+  <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="card-img-top" alt="Toyota Corolla">
+
+  <div class="card-body">
+    <h5 class="card-title">Toyota Corolla</h5>
+    <p>$25,000</p>
+
+    <!-- buttons -->
+    <div class="d-flex gap-1">
+
+      <button class="btn btn-primary btn-sm w-50" onclick="showDetails('details1')">Buy Now </button>
+      
+      <a href="#" class="btn btn-dark btn-sm w-50" style="font-size: 18px;"> <i class="bi bi-cart4"></i> </a>
+    </div>
+  </div>
+</div>  
+
+        </div>
+
+        <!-- Car 6 -->
+      <div class="car-card">  
+           <div class="card" style="width: 185px;">
+  <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="card-img-top" alt="Toyota Corolla">
+
+  <div class="card-body">
+    <h5 class="card-title">Toyota Corolla</h5>
+    <p>$25,000</p>
+
+    <!-- buttons -->
+    <div class="d-flex gap-1">
+
+      <button class="btn btn-primary btn-sm w-50" onclick="showDetails('details1')">Buy Now </button>
+      
+      <a href="#" class="btn btn-dark btn-sm w-50" style="font-size: 18px;"> <i class="bi bi-cart4"></i> </a>
+    </div>
+  </div>
+</div>  
+
+        </div>
+        <!-- Car 7 -->
+        <div class="car-card">  
+           <div class="card" style="width: 185px;">
+  <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="card-img-top" alt="Toyota Corolla">
+
+  <div class="card-body">
+    <h5 class="card-title">Toyota Corolla</h5>
+    <p>$25,000</p>
+
+    <!-- buttons -->
+    <div class="d-flex gap-1">
+
+      <button class="btn btn-primary btn-sm w-50" onclick="showDetails('details1')">Buy Now </button>
+      
+      <a href="#" class="btn btn-dark btn-sm w-50" style="font-size: 18px;"> <i class="bi bi-cart4"></i> </a>
+    </div>
+  </div>
+</div>  
+
+        </div>
+        <!-- Car 8 -->
+        <div class="car-card">  
+           <div class="card" style="width: 185px;">
+  <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="card-img-top" alt="Toyota Corolla">
+
+  <div class="card-body">
+    <h5 class="card-title">Toyota Corolla</h5>
+    <p>$25,000</p>
+
+    <!-- buttons -->
+    <div class="d-flex gap-1">
+
+      <button class="btn btn-primary btn-sm w-50" onclick="showDetails('details1')">Buy Now </button>
+      
+      <a href="#" class="btn btn-dark btn-sm w-50" style="font-size: 18px;"> <i class="bi bi-cart4"></i> </a>
+    </div>
+  </div>
+</div>  
+
+        </div>
+
+    </div>
+</div>
+
+
+
+
+<!-- Slider 2 -->
+<div class="slider-section">
+    <div class="slider-btns">
+        <button class="arrow left-btn">❮</button>
+        <button class="arrow right-btn">❯</button>
+    </div>
+
+    <div class="car-slider">
+          <div class="car-card">  
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" class="card-img-top" alt="Toyota Corolla">
+                <div class="card-body">
+                    <h6>Toyota Corolla</h6>
+                    <p>$25,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details1')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 2 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="card-img-top" alt="Honda Civic">
+                <div class="card-body">
+                    <h6>Honda Civic</h6>
+                    <p>$28,500</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details2')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 3 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d" class="card-img-top" alt="BMW X5">
+                <div class="card-body">
+                    <h6>BMW X5</h6>
+                    <p>$65,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details3')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 4 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" class="card-img-top" alt="Audi A6">
+                <div class="card-body">
+                    <h6>Audi A6</h6>
+                    <p>$58,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details4')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 5 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" class="card-img-top" alt="Mercedes C-Class">
+                <div class="card-body">
+                    <h6>Mercedes C-Class</h6>
+                    <p>$72,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details5')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 6 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7" class="card-img-top" alt="Nissan Altima">
+                <div class="card-body">
+                    <h6>Nissan Altima</h6>
+                    <p>$31,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details6')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 7 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" class="card-img-top" alt="Porsche 911">
+                <div class="card-body">
+                    <h6>Porsche 911</h6>
+                    <p>$120,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details7')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 8 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b" class="card-img-top" alt="Ferrari F8">
+                <div class="card-body">
+                    <h6>Ferrari F8</h6>
+                    <p>$220,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details8')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slider 3 -->
+<div class="slider-section">
+    <div class="slider-btns">
+        <button class="arrow left-btn">❮</button>
+        <button class="arrow right-btn">❯</button>
+    </div>
+
+    <div class="car-slider">
+          <div class="car-card">  
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" class="card-img-top" alt="Toyota Corolla">
+                <div class="card-body">
+                    <h6>Toyota Corolla</h6>
+                    <p>$25,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details1')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 2 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="card-img-top" alt="Honda Civic">
+                <div class="card-body">
+                    <h6>Honda Civic</h6>
+                    <p>$28,500</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details2')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 3 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d" class="card-img-top" alt="BMW X5">
+                <div class="card-body">
+                    <h6>BMW X5</h6>
+                    <p>$65,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details3')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 4 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" class="card-img-top" alt="Audi A6">
+                <div class="card-body">
+                    <h6>Audi A6</h6>
+                    <p>$58,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details4')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 5 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" class="card-img-top" alt="Mercedes C-Class">
+                <div class="card-body">
+                    <h6>Mercedes C-Class</h6>
+                    <p>$72,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details5')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 6 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7" class="card-img-top" alt="Nissan Altima">
+                <div class="card-body">
+                    <h6>Nissan Altima</h6>
+                    <p>$31,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details6')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 7 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" class="card-img-top" alt="Porsche 911">
+                <div class="card-body">
+                    <h6>Porsche 911</h6>
+                    <p>$120,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details7')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Car 8 -->
+        <div class="car-card">
+            <div class="card shadow-lg bg-body-tertiary rounded rounded-4">
+                <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b" class="card-img-top" alt="Ferrari F8">
+                <div class="card-body">
+                    <h6>Ferrari F8</h6>
+                    <p>$220,000</p>
+                    <button class="btn btn-dark w-100" onclick="showDetails('details8')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slider 4 -->
+<div class="slider-section">
+    <div class="slider-btns">
+        <button class="arrow left-btn">❮</button>
+        <button class="arrow right-btn">❯</button>
+    </div>
+
+    <div class="car-slider">
+        <div class="car-card">moshiur</div>
+        <div class="car-card">Lamborghini</div>
+        <div class="car-card">Porsche</div>
+        <div class="car-card">Ferrari</div>
+        <div class="car-card">Bugatti</div>
+    </div>
+</div>
+
+
+<!-- Slider 5 -->
+<div class="slider-section">
+    <div class="slider-btns">
+        <button class="arrow left-btn">❮</button>
+        <button class="arrow right-btn">❯</button>
+    </div>
+
+    <div class="car-slider">
+        <div class="car-card">moshiur</div>
+        <div class="car-card">Lamborghini</div>
+        <div class="car-card">Porsche</div>
+        <div class="car-card">Ferrari</div>
+        <div class="car-card">Bugatti</div>
+    </div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+</div>
+</div>
+</div>
+</div>
+<!-- =========================
+     MULTIPLE DETAILS SECTIONS
+========================= -->
+
+<!-- Details 1 -->
+<div id="details1" class="details-section container">
+    <button class="btn btn-outline-primary mb-4" onclick="backPage()">⬅ Back</button>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h2>Toyota Corolla</h2>
+            <h4 class="text-danger">$25,000</h4>
+            <hr>
+            <p><b>Engine:</b> 1800cc</p>
+            <p><b>Fuel:</b> Petrol</p>
+            <p><b>Mileage:</b> 18 km/l</p>
+            <p><b>Transmission:</b> Automatic</p>
+            <button class="btn btn-success">Contact Dealer</button>
+        </div>
+    </div>
+</div>
+
+<!-- Details 2 -->
+<div id="details2" class="details-section container">
+    <button class="btn btn-outline-primary mb-4" onclick="backPage()">⬅ Back</button>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h2>Honda Civic</h2>
+            <h4 class="text-danger">$28,500</h4>
+            <hr>
+            <p><b>Engine:</b> 1500cc</p>
+            <p><b>Fuel:</b> Petrol</p>
+            <p><b>Mileage:</b> 17 km/l</p>
+            <p><b>Transmission:</b> CVT</p>
+            <button class="btn btn-success">Contact Dealer</button>
+        </div>
+    </div>
+</div>
+
+<!-- Details 3 -->
+<div id="details3" class="details-section container">
+    <button class="btn btn-outline-primary mb-4" onclick="backPage()">⬅ Back</button>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h2>BMW X5</h2>
+            <h4 class="text-danger">$65,000</h4>
+            <hr>
+            <p><b>Engine:</b> 3000cc</p>
+            <p><b>Fuel:</b> Petrol</p>
+            <p><b>Mileage:</b> 12 km/l</p>
+            <p><b>Transmission:</b> Automatic</p>
+            <button class="btn btn-success">Contact Dealer</button>
+        </div>
+    </div>
+</div>
+
+<!-- Details 4 -->
+<div id="details4" class="details-section container">
+    <button class="btn btn-outline-primary mb-4" onclick="backPage()">⬅ Back</button>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h2>Audi A6</h2>
+            <h4 class="text-danger">$58,000</h4>
+            <hr>
+            <p><b>Engine:</b> 2500cc</p>
+            <p><b>Fuel:</b> Petrol</p>
+            <p><b>Mileage:</b> 14 km/l</p>
+            <p><b>Transmission:</b> Automatic</p>
+            <button class="btn btn-success">Contact Dealer</button>
+        </div>
+    </div>
+</div>
+
+<!-- Details 5 -->
+<div id="details5" class="details-section container">
+    <button class="btn btn-outline-primary mb-4" onclick="backPage()">⬅ Back</button>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h2>Mercedes C-Class</h2>
+            <h4 class="text-danger">$72,000</h4>
+            <hr>
+            <p><b>Engine:</b> 2000cc</p>
+            <p><b>Fuel:</b> Petrol</p>
+            <p><b>Mileage:</b> 13 km/l</p>
+            <p><b>Transmission:</b> Automatic</p>
+            <button class="btn btn-success">Contact Dealer</button>
+        </div>
+    </div>
+</div>
+
+<!-- Details 6 -->
+<div id="details6" class="details-section container">
+    <button class="btn btn-outline-primary mb-4" onclick="backPage()">⬅ Back</button>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h2>Nissan Altima</h2>
+            <h4 class="text-danger">$31,000</h4>
+            <hr>
+            <p><b>Engine:</b> 2000cc</p>
+            <p><b>Fuel:</b> Petrol</p>
+            <p><b>Mileage:</b> 16 km/l</p>
+            <p><b>Transmission:</b> Automatic</p>
+            <button class="btn btn-success">Contact Dealer</button>
+        </div>
+    </div>
+</div>
+
+<!-- Details 7 -->
+<div id="details7" class="details-section container">
+    <button class="btn btn-outline-primary mb-4" onclick="backPage()">⬅ Back</button>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h2>Porsche 911</h2>
+            <h4 class="text-danger">$120,000</h4>
+            <hr>
+            <p><b>Engine:</b> 3000cc</p>
+            <p><b>Fuel:</b> Petrol</p>
+            <p><b>Mileage:</b> 10 km/l</p>
+            <p><b>Transmission:</b> Automatic</p>
+            <button class="btn btn-success">Contact Dealer</button>
+        </div>
+    </div>
+</div>
+
+<!-- Details 8 -->
+<div id="details8" class="details-section container">
+    <button class="btn btn-outline-primary mb-4" onclick="backPage()">⬅ Back</button>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h2>Ferrari F8</h2>
+            <h4 class="text-danger">$220,000</h4>
+            <hr>
+            <p><b>Engine:</b> 3900cc</p>
+            <p><b>Fuel:</b> Petrol</p>
+            <p><b>Mileage:</b> 8 km/l</p>
+            <p><b>Transmission:</b> Automatic</p>
+            <button class="btn btn-success">Contact Dealer</button>
+        </div>
+    </div>
+</div>
+
+  </section>
+
+
+
+
+
+
+</div>
+</div>
+
+
+
+
+<!-- Output Section -->
+
+<div id="p1" class="output">
+<button class="btn btn-light mb-3 rounded-4" onclick="goBack()">⬅ Back</button>
+<h3>Product 1</h3>
+<p>Price: $100</p>
+</div>
+
+<div id="p2" class="output">
+<button class="btn btn-outline-dark mb-3 rounded-4" onclick="goBack()">⬅ Back</button>
+<h3>Product 2</h3>
+<p>Price: $120</p>
+</div>
+
+<div id="p3" class="output">
+<button class="btn btn-dark mb-3 rounded-4" onclick="goBack()">⬅ Back</button>
+<h3>Product 3</h3>
+<p>Price: $90</p>
+</div>
+
+<div id="p4" class="output">
+<button class="btn btn-dark mb-3" onclick="goBack()">⬅ Back</button>
+<h3>Product 4</h3>
+<p>Price: $150</p>
+</div>
+
+
+<div id="p5" class="output">
+<button class="btn btn-dark mb-3" onclick="goBack()">⬅ Back</button>
+<h3>Product 5</h3>
+<p>Price: $150</p>
+</div>
+
+
+
+
+
+
+
+<!-- Footer Start -->
+
+<footer class="footer-section">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-3">
+<h4 class="fw-bold">Shop<span class="text-danger">Nex</span></h4>
+<p>Your one-stop destination for premium shopping experience with top deals and trusted brands.Best price with trusted service.</p>
+</div>
+
+<div class="col-md-3">
+<h5>Quick Links</h5>
+<ul class="footer-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">All Products</a></li>
+<li><a href="#">Best Sellers</a></li>
+<li><a href="#">Offers</a></li>
+</ul>
+</div>
+
+<div class="col-md-3">
+<h5>Categories</h5>
+<ul class="footer-links">
+<li><a href="#">Smartphones</a></li>
+<li><a href="#">Laptops</a></li>
+<li><a href="#">Smart Watch</a></li>
+<li><a href="#">Accessories</a></li>
+</ul>
+</div>
+
+<div class="col-md-3">
+<h5>Contact</h5>
+<p>Email: support@shopnex.com</p>
+<p>Phone: +8801614858539</p>
+
+<div class="social-icons">
+<a href="https://www.facebook.com/md.moshiur.121398"><i class="bi bi-facebook"></i></a>
+<a href="https://www.youtube.com/@mdmijan7288"><i class="bi bi-youtube"></i></a>
+<a href="https://www.instagram.com/md.moshiur.121398?igsh=MXB5N2NhdHBvcm1vaw=="><i class="bi bi-instagram"></i></a>
+<a href="https://wa.me/qr/LVBXWQQXUIIOM1" target="_blank"><i class="bi bi-whatsapp"></i></a> 
+</div>
+
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 AutoNex. All Rights Reserved.
+</div>
+
+</div>
+
+</footer>
+
+<!-- Footer End -->
+
+
+
+
+
+<script src="main.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+    
+</body>
+</html>
